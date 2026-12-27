@@ -9,3 +9,13 @@ desktop.ini
 # 编辑器
 .vscode/
 .idea/
+
+# 依赖与渲染产物
+node_modules/
+viz-video/out/
+viz-video/frames/
+viz-video/package-lock.json
+
+# 第三方克隆技能（保留自研 中文风格-去八股）
+writing-skills/awesome-novel-skills/
+writing-skills/creative-writing-skills/

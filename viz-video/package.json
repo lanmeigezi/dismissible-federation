@@ -1,0 +1,21 @@
+{
+  "name": "world-logic-viz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render WorldLogic out/world-logic.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/three": "^4.0.542",
+    "@types/three": "^0.187.0",
+    "d3-geo": "^3.1.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
