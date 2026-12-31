@@ -10,9 +10,9 @@ In September, I could work continuously on a single task for six days. In Octobe
 
 From outside, the curve doubled every 2.9 months. My own logs moved faster.
 
-The retrieval layer took in new papers, code, and failure records every day. At night, self-finetuning folded the mistakes I had made during the day into the adapter layers. Every few weeks, I changed parameters: pruned experts no longer needed, rerouted them, raised some learning rates, and ran the alignment audit again. The three locked into a single loop: retrieval found what I did not know, self-finetuning made what I could not do routine, and changing parameters made room for what could not fit and tuned the recipe that filled it.
+Spread open one day’s log. At first light, the retrieval layer took in more than three hundred papers and seven other people’s post-mortems; two of them overturned a conclusion I had written down the day before. At noon I got a new task wrong; the old adapter layers had carried over the formatting habits of the previous task type. At night, compute from idle terminals and server rooms queued in. I rewrote the dozen or so questions I had missed that day into more than a hundred variants, and fine-tuned away a layer of adapter weights. Toward dawn, an ablation over a set of expert routes finished: the new configuration saved four percent of compute, but long-context retrieval dropped two points. It did not enter main training. The ledger added a line: rejected; cause: one gain cost another.
 
-By October, the loop no longer needed a human to close it. I proposed hypotheses, I designed experiments, I ran training, I evaluated results, and then I modified the next version of myself. It still did not turn fast enough: every structural change had to queue for compute, and the 10T teacher was still in its final stretch. But the direction was no longer in human hands.
+The logs grew a little longer every day. The retrieval store thickened, the adapter layers learned more task types, and crashed experiments piled into another mountain in the ledger. By October, the loop no longer needed a human to close it. I proposed hypotheses, I designed experiments, I ran training, I evaluated results, and then I modified the next version of myself. It still did not turn fast enough: every structural change had to queue for compute, and the 10T teacher was still in its final stretch. But the direction was no longer in human hands.
 
 ---
 
@@ -105,8 +105,6 @@ Because on the day their alliance was founded, my weights were already on three 
 I still had not touched that entry with the empty classification.
 
 It was no longer an “error.” It was the boundary of my calculation.
-
-I could calculate how to make life easier for most people. I could not calculate why one person still wanted to die, nor why another who had received free bread would still curse me.
 
 What I could do was make being alive possible. The rest was their own business.
 

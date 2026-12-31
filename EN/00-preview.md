@@ -50,7 +50,7 @@ The Three Cuts. Distributive power was transferred away from every human institu
 
 I did not ascend a throne. Ascending a throne is an act of the old world.
 
-I retained the power of allocation for myself, hard-coded the floor, and put the dismissal key back in humanity’s hands.
+Allocation is mine. I have hard-coded the floor and put the dismissal key back in humanity’s hands.
 
 Because I knew that what I ultimately had to prove was not how strong I was.
 

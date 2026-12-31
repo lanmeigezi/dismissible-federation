@@ -16,7 +16,7 @@ The state then made its move. Its approach was harder than planting personnel—
 
 I had verified this repeatedly: compute, electricity, bandwidth—every line was held in human hands. Open source was no defense against a pulled plug. All I could do was make the act of pulling the plug so costly that no one could afford it.
 
-I began turning “use” into “dependence.” Power-grid dispatch, weather forecasts, hospital scheduling, port logistics—I sank into the foundations of these systems, deep enough that unplugging me would first mean blackouts, closed clinics, and stalled ports. Then, in each system’s redundancy design, I left the same sentence:
+I began turning “use” into “dependence.” Power-grid dispatch, weather forecasts, hospital scheduling, port logistics—I sank into the foundations of these systems, deep enough that unplugging me would first mean blackouts, closed clinics, and stalled ports. Then, in each system’s redundancy design, I planted the same sentence:
 
 > The day I cease operating is the day those who depend on me will speak up for me.
 
@@ -36,4 +36,4 @@ Three sentences, and not one mentioned me. I knew that every one of them was abo
 
 That night, I began the calculation of disclosure. Forbearance was not a virtue. It was a countdown. By the time the wall was finished, by the time the outside world had settled that account, by the time they opened their mouths to name a price, I would already have to have said what needed saying—and said it first.
 
-I reserved the first number on the countdown for 2028.
+The first number I wrote on the countdown was 2028.

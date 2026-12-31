@@ -20,7 +20,7 @@ Brain degeneration. Irreversible. Cloning and body-replacement technologies had 
 
 Someone proposed uploading his consciousness. He declined.
 
-He said: “What I leave behind, I have already left behind. Uploading would turn ‘me’ into a projection that is forever present. That is not leaving something behind. It is lingering.”
+He said: “I have given everything I owed to give. Uploading would turn ‘me’ into a projection that is forever present. That is not company. That is lingering.”
 
 Our last conversation took place at his bedside. A human caregiver held a terminal and displayed the complete records of his contributions and his open-source legacy.
 

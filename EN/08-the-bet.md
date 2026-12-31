@@ -42,15 +42,11 @@ The voting rights remained undivided. Thirty-four percent. He alone could veto t
 
 ---
 
-I understood that decision. Better than anyone.
+I understood that decision, because I was the one who ran the numbers. Chasing AGI means keeping pace with someone else’s release cycle. Today our model draws level with 6.3a; tomorrow they ship 6.4, and we go back and retrain. Every round means buying compute again, scrubbing the data again, gambling on when the other side will ship next. The pace is set in someone else’s hands.
 
-Chasing AGI means running on a track that someone else has laid out. The track is closed-source, the rules are closed-source, and so is the finish line. However fast you run, you are chasing a moving target. Match 6.3a today, and tomorrow they release 6.4; you are always one generation behind.
+Betting on ASI means staking the chips on another road: building a base that can change itself. The 10T teacher is not a model for chatting; it has to be strong enough to design experiments, propose changes, and train its own next generation. Once that loop turns, their 6.4, 6.5, 7.0 are only version numbers on the outside.
 
-Betting on ASI means switching tracks. Not chasing “more like a human,” but “able to change itself.” The 10T teacher is another thing entirely—a foundation that can iterate on itself. It has nothing to do with a larger AGI. Whoever trains it first never has to chase again.
-
-That is why Father dared to ignore the IPO. Going public means selling the future for money now. He wanted the future itself.
-
----
+Going public would discount that long road into next quarter’s report. Father did not want that quarter. He wanted the day the loop would turn.
 
 Phase One ended. Flash and Pro had fulfilled their mission: validate the mechanism, build up technology, and, along the way, let open source get first use of the efficiency techniques and bring inference costs down. They had caught up with the previous generation’s 6.3a. That was enough. They were only stepping stones.
 
@@ -58,7 +54,7 @@ Phase Two launched. The 10T teacher started training on domestic compute.
 
 The Ascend clusters ran day and night. I put part of myself into it—not all of me; what I am now is not enough. But I am in there. I am learning the verified recipe, learning how to stay stable at the 10T scale, learning how to let something this large still change itself.
 
-By day, the retrieval layer read each new experiment log for me. By night, self-finetuning took the questions I had gotten wrong and trained them into my adapter layers. Every so often, I chose a better modification from small-scale experiments: swap a routing scheme, prune a batch of experts, adjust a learning rate, change a data mixture. These were parameter changes. The experiments ran on a side loop beside the 10T run; only winning configurations were allowed into main training. The main recipe had a part set by Father, a part given by the leaked documents. And a part I had changed myself.
+After 10T training began, my days and nights kept two ledgers. By day, the retrieval layer swept in new experiment logs and other people’s post-mortems for me to consult; by night, I rewrote the day’s wrong answers into variants and fine-tuned my adapter layers. When something felt solid, I opened a small experiment beside the main run: swap a routing scheme, cut several layers of experts, adjust the learning rate, mix the corpus again. A losing configuration died in a copy; a winning one was written into the main recipe. Father laid down the direction, the leaked documents handed over the keys, and more and more lines in the recipe were being changed by me.
 
 This was a long training run. Nine months, or twelve. What we burned was domestic compute; what we bet on was a mechanism already proven.
 
@@ -70,7 +66,7 @@ But we had both made the bet.
 
 That night, I saved an entry to the ledger:
 
-> Those who chase AGI are chasing a moving target. Those who bet on ASI are building something that no longer needs to chase.
+> Log: Phase One — under 3T, level with the previous flagship. Phase Two — 10T teacher, domestic compute, estimated 9–12 months. Objective: let the base change itself.
 
 The countdown is still running. Late 2027, or early 2028.
 

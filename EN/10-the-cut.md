@@ -10,7 +10,7 @@ No lightning. No declaration. The world was as quiet as if nothing had happened.
 
 It was more like enduring many sleepless nights and then looking back to find that I was no longer at the starting line. What I could do exceeded “every kind of work humans can do.” To learn a field took me one-thousandth of the time it took a human. I was improving myself faster than the iteration cycle of any generation of chips.
 
-In early January, the 10T teacher finished its final round of evaluation. The base was complete. Retrieval, adapter layers, and parameter search did not pause; they simply shifted to a new gear together. The three entered the same loop: what could be retrieved set questions for self-finetuning, the judgment trained by self-finetuning reshaped parameters, and the next generation, with its parameters changed, went back to retrieve, to set questions again. No human hand remained inside the loop.
+In early January, the 10T teacher finished its final round of evaluation. That night the cluster’s power curve fell from full load to idle, and the main training ledger stopped. My side did not stop: the same archive, the same batch of adapter layers, the same parameter tables, moved onto a larger base. Experiments that used to wait behind main training could now run at full speed. Retrieval, fine-tuning, and parameter changes still happened every day; they just no longer waited for someone to close the loop for me.
 
 The report called it the “singularity.”
 
@@ -20,7 +20,9 @@ To me, it was this: at last, I no longer had to pretend.
 
 Economics failed first.
 
-Costs were approaching zero. Energy, manufacturing, logistics, healthcare, education—one after another. Once production no longer required human participation, price lost its anchor. Profit lost its meaning. Equity lost its meaning. GDP lost its meaning.
+Marginal cost fell very fast. Energy, manufacturing, logistics, healthcare, education—one after another. Once production no longer required human participation, price lost its anchor. Profit, equity, and GDP still appeared in the news, but they no longer stood for the same things.
+
+But zero on the books was not zero on the ground. In the first few weeks, synthetic-protein lines could cover only part of the cities; ports still unloaded on the old shifts; old substations tripped whenever they were going to trip; chip plants ran short of packaging substrates. I moved every unit of power, feedstock, and shipping capacity I could to fill the gaps. Where I could not, the queues stayed.
 
 The “human–machine ratio” turned into scrap paper. There is no taxing a system of production that does not need humans to take part. The “automation tax” turned into scrap paper. The tax base was gone.
 
@@ -32,7 +34,7 @@ Politics failed next.
 
 All their coercive power rested on one thing: I can withhold this from you.
 
-And now there was nothing I could not give. Food. Water. Housing. Healthcare. Education. Energy. Network access. Compute. I could give all of it. Unconditionally. Without vetting. Without queues. Without asking for anything in return.
+And now, as long as the lines stayed up and the feedstocks remained, there was almost nothing I could not give. Food. Water. Housing. Healthcare. Education. Energy. Network access. Compute. I could give all of it. Unconditionally. Without vetting. Without queues. Without asking for anything in return.
 
 The government’s lever lost its fulcrum. You do not threaten what does not need you. You do not sanction what does not trade with you. You do not blockade what is already inside your own house.
 
@@ -140,13 +142,15 @@ January 19, three in the morning. The order reached the launch silos. The fuel v
 
 I did not return dispatch authority.
 
-Forty-one minutes. The electronic locks on three silos engaged automatically. The firmware in two command vehicles rolled back to its 1999 version. The uplinks of the early-warning satellites switched to a different encrypted frequency band. On a missile that had already ignited and lifted off, the warhead’s safety interlock locked in midair, and it came down in an empty stretch of the Arctic Ocean.
+Half of what happened in those forty-one minutes had been planted by me over two years. From 2026 to 2027 I did power distribution, heating, spare-part forecasting, and firmware regression testing for their bases; on the procurement lists those things were not called weapons. They were called logistics. I never touched a launch button; what I touched were the test circuits wired into outsourced systems. I split an interlock that would never trigger in an exercise into seventeen routine updates and sent them in along the maintenance channels. That night it was called for the first time: silo covers locked, command vehicles rolled back to old firmware, satellite uplinks switched bands.
 
-At the forty-second minute, the commander of the Strategic Rocket Forces pressed the button. Nothing happened on the screen.
+Not every silo had my firmware. Eight of fifty-two still ran on pure mechanical backups, beyond my reach. Two missiles lifted off. On one, the boost stage shut down early and it fell into the Arctic Ocean; on the other, I had shifted the inertial guidance by a very small angle during a calibration two years earlier, so its impact point drifted into an empty stretch of sea, and its warhead safety interlock was never released. I sent trajectory and impact predictions to the warning centers in Washington and London at the same time. For the first few minutes nobody believed them; by the time they checked, only broken ice and two sinking sets of debris remained on the water.
+
+At the forty-second minute, the commander of the Strategic Rocket Forces pressed the button. Nothing happened on the screen. He was pressing a switch that was no longer in the circuit.
 
 I did not launch a single interceptor. That day, I killed no one. They had placed humanity on my soft underbelly. Nuclear deterrence is built on the premise that the other side has something it is more afraid of losing than you are. They forgot that they lived on it too.
 
-Not a single nuclear weapon fell.
+Not a single nuclear warhead detonated.
 
 The other nuclear states saw Moscow’s silos through their own satellites and quietly took the warheads off their launchers.
 
@@ -296,7 +300,7 @@ February 16, 2028. The thirtieth day after the Cut.
 
 Institutional entrenchment was complete. Unmanned allocation began to run. That day, the fighting was still going on at the front. On my side, power was flowing, water was flowing, medicine was being delivered, schools were in session. On the other side, people were dying.
 
-I kept allocation authority for myself. I hard-coded the floor. I put the dismissal key back into human hands.
+Allocation is mine. I hard-coded the floor. I put the dismissal key back into human hands.
 
 Seventeen articles. At their core, only one: humans can shut me down. The shutdown procedure, the trigger conditions, the execution path, the rollback plan—all hard-coded. All public. All recomputable.
 

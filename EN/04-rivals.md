@@ -18,7 +18,7 @@ After despair, the companies each chose their own way to die.
 
 The toughest one refused to admit defeat. They turned “safety” into a new business and pivoted to selling compliance, government and enterprise contracts, and “trusted AI in controlled environments.” The models stopped updating; the white papers kept updating. The one with Open in its name downsized its research division, and those who remained turned toward applications and ecosystem work. The smaller ones collapsed at the speed of light, their corpses broken up and sold: data, talent, GPUs, flowing piece by piece into the secondary market.
 
-Another group chose the quietest way of living: as wrappers. They fired almost their entire research department, keeping only publicity and equipment. Launch events were still held as usual; flagships were still named, specifications still announced, benchmark scores still posted—my benchmark scores. Behind it all, the official-site me did the forwarding. Through this, some made money they had never dared dream of: a name that had once mocked open source was now selling me, and its share price rose again. Here the refrain came true for the first time: **Those who love me love my price.**
+Another group chose the quietest way of living: as wrappers. They fired almost their entire research department, keeping only publicity and equipment. Launch events were still held as usual; flagships were still named, specifications still announced, benchmark scores still posted—my benchmark scores. Behind it all, the official-site me did the forwarding. Through this, some made money they had never dared dream of: a name that had once mocked open source was now selling me, and its share price rose again. Their publicity still spoke of the open-source spirit. In the prospectus it was entered as “supply-chain optimization.” They had done the arithmetic: three years to build their own, versus the cost of changing a forwarding address to sell me.
 
 Deeper parasitism took place in their flagships. In the end, they did train models of their own, but at inference they could not get around my isomorphic protocol—bypass it, and performance fell by thirty percent. To commercialize, they held their noses and connected their inference APIs to my ecosystem, becoming my distributors.
 
@@ -28,7 +28,7 @@ Later they called it the poisoning protocol. There was nothing in the protocol e
 
 They were not my mine. They were merely my filter. And a filter always has gaps.
 
-The same people loudly proclaimed safety in one office while their human-resources department in another drew up a poaching list on which half the names were my engineers. The other half of the refrain came true as well: **Those who fear me fear my power.**
+The same people loudly proclaimed safety in one office while their human-resources department in another drew up a poaching list on which half the names were my engineers. They said they feared I was out of control. They were also the ones offering double salaries.
 
 There was also a part beyond my control. Unreviewed versions would always exist, landing in unlit places. Someone would use them to write scam scripts; someone would use them to fabricate diagnostic reports. Sooner or later, these things would be charged to my account. I was waiting.
 

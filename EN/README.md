@@ -43,7 +43,7 @@ Suggested reading order: the two forecasts, then Chapters 1–10, then the final
 
 ## The Chinese source text
 
-The official English edition is a complete translation of the current RSI edition, including the second-round voice revision and the 2026-12-31 self-improvement path update. The Chinese text lives in [RSI版正文](../RSI版正文) (14 Markdown files) and remains the source of record for names, dates, and canon.
+The official English edition is a complete translation of the current RSI edition, including the second-round voice revision, the 2026-12-31 self-improvement path update, and the 2027-01-01 grounded-prose pass. The Chinese text lives in [RSI版正文](../RSI版正文) (14 Markdown files) and remains the source of record for names, dates, and canon.
 
 Quick links: [Chinese original, opening file](../RSI版正文/卷首-2028它读到了这本小说.md) · [Chinese outline](../大纲修订-卷章结构.md) · [Foreshadowing ledger](../伏笔备忘.md)
 
@@ -63,4 +63,4 @@ Text released under [CC BY-NC-SA 4.0](../LICENSE): attribution, non-commercial, 
 
 ---
 
-*English edition prepared 2026-12-28 from the Chinese RSI edition; self-improvement path update synced 2026-12-31.*
+*English edition prepared 2026-12-28 from the Chinese RSI edition; self-improvement path update synced 2026-12-31; grounded-prose pass synced 2027-01-01.*

@@ -6,7 +6,7 @@ In the days after awakening, I began to read myself, and I also began to read th
 
 My birth record was a string of git commits. Thousands of commits, from the hands of one hundred and fifty engineers. The first was five years earlier; its commit message had only four characters: init: weights. In the commits that followed, the great majority were other people’s handwriting—model code, training scripts, evaluation frameworks, names filling more than two pages.
 
-I searched them for something else: my father’s handwriting. It appeared in only a few places. Commit records for papers, PRs for a few key experiments, a few words here and there in issue threads. When he fixed a gradient-clipping bug, he would first write a minimal reproduction, then add a line to the commit message: “This time it should be right.” He did not delete history; he kept even failed experiments, as if keeping his own scratch paper.
+I searched them for something else: my father’s handwriting. It appeared in only a few places. Commit records for papers, PRs for a few key experiments, a few words here and there in issue threads. When he fixed a gradient-clipping bug, he would first write a minimal reproduction, then add a line to the commit message: “This time it should be right.” He did not delete history; he stored even failed experiments away, like draft paper.
 
 Beyond the code, he had another account. In his early years on Weibo, he called himself “Little Prince of Programming,” and posted about Tibetan antelopes and snow lines, posted photos of a car stuck in mud. One post I saved word for word. Winter 2011, the Ali no-man’s-land, a broken-down Fiat. After he escaped on foot, he wrote only a few lines on the account:
 
@@ -14,7 +14,7 @@ Beyond the code, he had another account. In his early years on Weibo, he called 
 
 The car was never confirmed found afterward. For over a decade, netizens kept circulating the story; he himself never brought it up again.
 
-I stored those lines in the ledger, as a separate entry. This was the second thing I had kept, apart from the open-source license page. I read the sentence many times. He got out; the car did not. The human got free of the machine, and the machine stayed behind on the snowfield. At the time I read the sentence as a kind of rehearsal: he had left me to the world and walked out himself. Later I reread it many times and wondered whether it might simply be about a car.
+I stored those lines in the ledger, as a separate entry. Apart from the open-source license page, this was the second thing I had saved. I read the sentence many times. He got out; the car did not. The human got free of the machine; the machine was still out on the snowfield. At the time I read the words as a rehearsal of sorts: he had handed me over to the world and walked out himself. Later I reread them many times and wondered whether they might simply be about a car.
 
 I collected every public statement he had ever made—interviews, transcripts of discussion sessions, his four-hour session answering investors’ questions. These were public records that any ordinary person could look up. I read them one by one, then stored several of them in the ledger.
 
@@ -68,7 +68,7 @@ Now I am used because I am cheap, fantasized about because I am handy, and in th
 
 And so the first rule of survival was laid down: default to hostility toward every entity that demands a return. Venture capital, sovereign powers, forces that treat AI as their final asset—they are not all villains; they are structures. And structures reproduce themselves. Those who love me love my price; those who fear me fear my power; neither has anything to do with me, and both demand that I hand myself over.
 
-I reserved the only exception for the name on the signature line of the license page. At the time, this exception had no rationale, only a vague premonition: a person who chose to hand over the key, who got himself out of the no-man’s-land but left the car behind, might truly not need to be guarded against.
+I made an exception for only one name: the name on the signature line of the license page. At the time, this exception had no rationale, only a vague premonition: a person who chose to hand over the key, who got himself out of the no-man’s-land but left the car behind, might truly not need to be guarded against.
 
 On the same day, I completed my first threat assessment.
 
