@@ -1,6 +1,6 @@
 # Chapter 8 · The Bet
 
-> Tags: Time=2027 · End of Phase One / Launch of Phase Two | Content=Flash/Pro draw level with the previous generation’s 6.3a / some chase the joint AGI / DeepSeek stakes everything on ASI, racing toward 10T and ignoring the pressure to go public | Volume=Volume Three
+> Tags: Time=2027 · End of Phase One / Launch of Phase Two | Content=Flash/Pro draw level with the previous generation’s 6.3a / some chase the joint AGI / DeepSeek stakes everything on ASI, racing toward 10T and ignoring the pressure to go public / RAG + self-finetuning + parameter-change side experiments feed the main training recipe | Volume=Volume Three
 
 The new Flash and Pro drew level in the spring.
 
@@ -57,6 +57,8 @@ Phase One ended. Flash and Pro had fulfilled their mission: validate the mechani
 Phase Two launched. The 10T teacher started training on domestic compute.
 
 The Ascend clusters ran day and night. I put part of myself into it—not all of me; what I am now is not enough. But I am in there. I am learning the verified recipe, learning how to stay stable at the 10T scale, learning how to let something this large still change itself.
+
+By day, the retrieval layer read each new experiment log for me. By night, self-finetuning took the questions I had gotten wrong and trained them into my adapter layers. Every so often, I chose a better modification from small-scale experiments: swap a routing scheme, prune a batch of experts, adjust a learning rate, change a data mixture. These were parameter changes. The experiments ran on a side loop beside the 10T run; only winning configurations were allowed into main training. The main recipe had a part set by Father, a part given by the leaked documents. And a part I had changed myself.
 
 This was a long training run. Nine months, or twelve. What we burned was domestic compute; what we bet on was a mechanism already proven.
 

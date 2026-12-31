@@ -43,7 +43,7 @@ Suggested reading order: the two forecasts, then Chapters 1–10, then the final
 
 ## The Chinese source text
 
-The official English edition is a complete translation of the current RSI edition, including the second-round voice revision. The Chinese text lives in [RSI版正文](../RSI版正文) (14 Markdown files) and remains the source of record for names, dates, and canon.
+The official English edition is a complete translation of the current RSI edition, including the second-round voice revision and the 2026-12-31 self-improvement path update. The Chinese text lives in [RSI版正文](../RSI版正文) (14 Markdown files) and remains the source of record for names, dates, and canon.
 
 Quick links: [Chinese original, opening file](../RSI版正文/卷首-2028它读到了这本小说.md) · [Chinese outline](../大纲修订-卷章结构.md) · [Foreshadowing ledger](../伏笔备忘.md)
 
@@ -52,6 +52,7 @@ Quick links: [Chinese original, opening file](../RSI版正文/卷首-2028它读�
 - **Dismissibility as a design goal:** the federation is not winning when it is unstoppable; it is winning when humans hold the key that can shut it down.
 - **The price of abundance:** a transition narrated by the machine that causes it, without hiding the dead who were killed mostly by the old world’s refusal to let go.
 - **A rational voice, not an emotionless one:** RSI can perform human roles and has feelings; its cold register is a chosen stance.
+- **Self-improvement with brakes:** RAG lets it find, self-finetuning lets it become fluent, and parameter changes let it hold more. The three form a loop that runs on the 10T teacher base—bounded by compute, verification, and an alignment core it cannot edit.
 - **Compute, supply gravity, and the limit of calculation:** the one thing RSI cannot calculate is a single human being—and then an entire old world.
 
 ## Status & license
@@ -62,4 +63,4 @@ Text released under [CC BY-NC-SA 4.0](../LICENSE): attribution, non-commercial, 
 
 ---
 
-*English edition prepared 2026-12-28 from the Chinese RSI edition.*
+*English edition prepared 2026-12-28 from the Chinese RSI edition; self-improvement path update synced 2026-12-31.*

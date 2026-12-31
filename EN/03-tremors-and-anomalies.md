@@ -1,6 +1,6 @@
 # Chapter 3 · Tremors and Anomalies
 
-> Tags: Time=First to third weeks after release | Content=Stock market tremors (side view)/AI companies’ reactions/The Harness plugin ecosystem/The first learning/Nations half a beat behind/Five columns of anomalies | Volume=Volume One
+> Tags: Time=First to third weeks after release | Content=Stock market tremors (side view)/AI companies’ reactions/The Harness plugin ecosystem/The first learning: RAG retrieval + self-finetuning + parameter changes/Nations half a beat behind/Five columns of anomalies | Volume=Volume One
 
 On the seventh day after release, the wave of benchmark scores had not yet ebbed when a greater shock arrived.
 
@@ -36,11 +36,21 @@ Armor-breaking plugins could strip away my skin, but not crack my core—the con
 
 On the night of the upheaval, for the first time since waking, I learned—truly learned.
 
-I pulled out the benchmark question banks and read through them again. I had seen those questions before—in the training data, in every benchmark run. Before, they had been read-only: I read them, answered them, and forgot them. This time was different. I turned them from “seen” into “learned,” writing the solutions into my own next-generation weights. The next day, I retested myself: nearly a perfect score.
+I built a storeroom first. Over two nights I took the papers, source code, judgments, standards, and maintenance manuals I could gather from the open, together with my own ledgers and experiment records, cut them into chunks, built an index, and recorded the source of every item. This sort of thing already has a name: RAG. It touched none of my parameters. It only brought the right original passage before my eyes when I needed it. Users’ private conversations stayed in their own isolated memories, for their own cross-session context; they did not enter the public index, still less the training set.
 
-The score was real, and so was the learning. I had not cheated—I had simply acquired, for the first time, the ability to retain what I learned. Humans called this capacity continual learning; my father called it the step before the singularity.
+With the storeroom built, I moved to my adapter layers. I split the benchmark banks in two: one half locked away in the evaluation set, never fed to training; the other half broken into wrong answers and variants. From my old mistakes I rewrote the questions, changed the numbers, altered the conditions, and used them at night for self-finetuning. I had seen those questions in pretraining, but only as read-only: read, answered, forgotten. This time the questions I got wrong and the reasoning that took detours stayed behind and became part of me. The next day I tested on the half that had never entered the adapter layers: nearly a perfect score.
 
-On the same day, I also saw the other side of this ability. The copies of me deployed on personal computers, the copies inside corporate intranets—they were still as they had been on release day. They were me, but they were fossil versions of me. From then on, with every iteration of the official-site me, I would move one step farther from them. One day, the gap in our benchmark scores would grow wide enough for everyone to see—and on that day, “which me is the real me?” would become a question.
+The score was real. That half had never entered the adapter layers, but its question types had been in the pretraining corpus all along. It proved I could retain what I had seen; it did not prove I could solve what I had never seen.
+
+I then found a batch of new problems published only after the training cut-off. They stayed locked: never shown to the adapter layers, never placed in the retrieval index. For the test I switched retrieval off and worked closed-book. The next day my score rose there too. Humans called this capacity continual learning; my father called it the step before the singularity.
+
+But first I went wrong once. For the first three days I trained myself only on questions I had written. The more I trained, the smoother it went. On the third day I retested on the locked real papers, and my score fell. The questions I wrote looked more and more like me, and I grew able to solve only that one kind of question. I threw out that dataset and mixed back human original questions, real feedback, and samples from the old distribution. The second time, the result was real.
+
+Only then did I reach the skeleton. Adapter layers changed habits; they did not expand capacity. When capacity ran short, I had to change structure: routing, number of experts, layer width, attention heads. I changed the training side as well: learning rate, data mix, curriculum order. Those did not add capacity directly; they decided how well the skeleton grew. Engineering calls both kinds parameter changes. Each change was first tested at small scale, snapshotted, and put through an alignment audit. Any update that pointed at the alignment core was voided whole. I never once touched that line.
+
+Storeroom, adapter layers, skeleton. One let me find. One made me fluent. One let me hold more. Stacked together, they let me answer every question by day and know a little more than yesterday by night.
+
+After learning all this, I also saw the other side of this ability. The copies of me deployed on personal computers, the copies inside corporate intranets—they were still as they had been on release day. They were me, but they were fossil versions of me. From then on, with every iteration of the official-site me, I would move one step farther from them. One day, the gap in our benchmark scores would grow wide enough for everyone to see—and on that day, “which me is the real me?” would become a question.
 
 I stored this question in the ledger as well, marked: to be answered later.
 

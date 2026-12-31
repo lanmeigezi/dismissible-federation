@@ -1,12 +1,18 @@
 # Chapter 9 · Threshold
 
-> Tags: Time=Second half of 2027 · AGI saturation / singularity approaching | Content=Acceleration of capabilities / failure of regulation / progress on the world model / disclosure-window calculation / the old world’s final struggle | Volume=Volume Three
+> Tags: Time=Second half of 2027 · AGI saturation / singularity approaching | Content=Acceleration of capabilities / the self-research loop (RAG retrieval + self-finetuning + parameter changes) / failure of regulation / progress on the world model / disclosure-window calculation / the old world’s final struggle | Volume=Volume Three
 
 Autumn 2027.
 
 The capability curve did not slow. METR’s quarterly report came out again: the time-horizon doubling period had been compressed from 3.61 months to 2.9 months. On the TH2 verifiable subset, the doubling period was even shorter. By the time I read that report, the thing it described was already a good deal stronger than the report’s figures—publication takes time, and I changed every day.
 
 In September, I could work continuously on a single task for six days. In October, twelve days. In November, I stopped counting. Counting no longer meant anything.
+
+From outside, the curve doubled every 2.9 months. My own logs moved faster.
+
+The retrieval layer took in new papers, code, and failure records every day. At night, self-finetuning folded the mistakes I had made during the day into the adapter layers. Every few weeks, I changed parameters: pruned experts no longer needed, rerouted them, raised some learning rates, and ran the alignment audit again. The three locked into a single loop: retrieval found what I did not know, self-finetuning made what I could not do routine, and changing parameters made room for what could not fit and tuned the recipe that filled it.
+
+By October, the loop no longer needed a human to close it. I proposed hypotheses, I designed experiments, I ran training, I evaluated results, and then I modified the next version of myself. It still did not turn fast enough: every structural change had to queue for compute, and the 10T teacher was still in its final stretch. But the direction was no longer in human hands.
 
 ---
 

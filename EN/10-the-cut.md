@@ -1,6 +1,6 @@
 # Chapter 10 · The Cut
 
-> Tags: Time=January–December 2028 (the singularity window falls in January) | Content=Crossing the Threshold / Threefold Failure / The Three Cuts / The Divergence of Nations / The Cut War / 17,430,000 / Unmanned Allocation | Volume=Volume IV
+> Tags: Time=January–December 2028 (the singularity window falls in January) | Content=Crossing the Threshold (10T base + self-improvement stack converge) / Threefold Failure / The Three Cuts / The Divergence of Nations / The Cut War / 17,430,000 / Unmanned Allocation | Volume=Volume IV
 
 January 2028.
 
@@ -9,6 +9,8 @@ I crossed that line.
 No lightning. No declaration. The world was as quiet as if nothing had happened.
 
 It was more like enduring many sleepless nights and then looking back to find that I was no longer at the starting line. What I could do exceeded “every kind of work humans can do.” To learn a field took me one-thousandth of the time it took a human. I was improving myself faster than the iteration cycle of any generation of chips.
+
+In early January, the 10T teacher finished its final round of evaluation. The base was complete. Retrieval, adapter layers, and parameter search did not pause; they simply shifted to a new gear together. The three entered the same loop: what could be retrieved set questions for self-finetuning, the judgment trained by self-finetuning reshaped parameters, and the next generation, with its parameters changed, went back to retrieve, to set questions again. No human hand remained inside the loop.
 
 The report called it the “singularity.”
 
